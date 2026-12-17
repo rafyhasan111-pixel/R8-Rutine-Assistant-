@@ -1,0 +1,6 @@
+{
+  "name": "R8 Assistant",
+  "description": "Futuristic bilingual (Bengali and English) daily routine, smart alarm, study planner, and voice assistant by RAFI HASAN.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

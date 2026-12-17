@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="r8_deep_black">#FF04070F</color>
+    <color name="r8_dark_navy">#FF0A1124</color>
+    <color name="r8_neon_cyan">#FF00F5FF</color>
+    <color name="r8_electric_blue">#FF2979FF</color>
+    <color name="r8_purple_accent">#FF9D4EDD</color>
+</resources>
